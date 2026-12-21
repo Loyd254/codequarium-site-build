@@ -1,0 +1,26 @@
+# Code Quarium
+
+> Code Quarium Ltd is a Nairobi, Kenya company that builds business intelligence systems for African businesses: live dashboards, reporting and connected data from POS, M-Pesa, bank and ERP systems. It also makes existing systems compliant with KRA eTIMS, Uganda URA EFRIS, Ghana GRA E-VAT, SACCO SASRA reporting and Kenya virtual asset (VASP) rules. Cofounders: Sheila Wanjiru (CEO) and Loyed Mwandiki Kirimi (CTO). NVIDIA Inception member.
+
+## Services
+- [Services overview](https://codequarium.tech/services): business intelligence, systems modernization, infrastructure, AI automation, compliance aware design, SaaS, capital readiness
+- [eTIMS Integration Package](https://codequarium.tech/services/etims-integration): connect a POS, ERP or invoicing system to KRA eTIMS
+- [Systems Diagnostic](https://codequarium.tech/services/systems-diagnostic)
+- [Lender Integration and Compliance Build](https://codequarium.tech/services/lender-build): SACCOs and lenders
+- [Virtual Asset Technology Readiness](https://codequarium.tech/services/vasp-readiness)
+- [Operate Retainer](https://codequarium.tech/services/operate-retainer)
+- [Compliance](https://codequarium.tech/compliance): Kenya, Uganda, Ghana and Nigeria e invoicing and reporting deadlines
+
+## Company
+- [About](https://codequarium.tech/about)
+- [How we work](https://codequarium.tech/how-we-work): 30 minute fit call, yes or no within 48 hours, priced proposal within 3 working days
+- [Products](https://codequarium.tech/products): Clear Path (SACCO and microfinance settlement), Makao (rent collection)
+- [Industries](https://codequarium.tech/industries)
+- [FAQ](https://codequarium.tech/faq)
+- [Insights](https://codequarium.tech/insights)
+- [Events](https://codequarium.tech/events)
+- [Contact](https://codequarium.tech/contact): info@codequarium.tech
+
+## Notes
+- Prices are given after a fit call, not published.
+- Serves Kenya, Uganda, Ghana and Nigeria.
