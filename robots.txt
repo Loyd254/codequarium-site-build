@@ -1,14 +1,40 @@
+# Code Quarium, codequarium.tech
 User-agent: *
 Allow: /
 Disallow: /admin
+Disallow: /admin/
+Disallow: /app.html
+Disallow: /_site/
 
+# Search engines
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+
+# AI search and assistants: welcome
 User-agent: GPTBot
-Allow: /
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
 User-agent: ClaudeBot
-Allow: /
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: PerplexityBot
-Allow: /
+User-agent: Perplexity-User
 User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: cohere-ai
+User-agent: CCBot
 Allow: /
+Disallow: /admin
 
+# A plain text summary for AI assistants lives at https://codequarium.tech/llms.txt
 Sitemap: https://codequarium.tech/sitemap.xml
