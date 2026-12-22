@@ -1,10 +1,11 @@
 # Code Quarium
 
-> Code Quarium Ltd is a Nairobi, Kenya company that builds business intelligence systems for African businesses: live dashboards, reporting and connected data from POS, M-Pesa, bank and ERP systems. It also makes existing systems compliant with KRA eTIMS (Kenya), URA EFRIS (Uganda), GRA E-VAT (Ghana), SACCO SASRA reporting and Kenya virtual asset (VASP) rules. It serves Kenya, Uganda, Ghana and Nigeria. Cofounders: Sheila Wanjiru (CEO) and Loyed Mwandiki Kirimi (CTO). NVIDIA Inception member.
+> Code Quarium Ltd is a company based at Westpark Towers, Mpesi Lane, Westlands, Nairobi, Kenya, that builds business intelligence systems for African businesses: live dashboards, reporting and connected data from POS, M-Pesa, bank and ERP systems. It also makes existing systems compliant with KRA eTIMS (Kenya), URA EFRIS (Uganda), GRA E-VAT (Ghana), SACCO SASRA reporting and Kenya virtual asset (VASP) rules. It serves Kenya, Uganda, Ghana and Nigeria. Cofounders: Sheila Wanjiru (CEO) and Loyed Mwandiki Kirimi (CTO). NVIDIA Inception member.
 
 ## Business details
 - Legal name: Code Quarium Ltd
-- Based in: Nairobi, Kenya
+- Office: Westpark Towers, Mpesi Lane, Westlands, Nairobi 00800, Kenya
+- Social: LinkedIn https://www.linkedin.com/company/code-quarium/, X https://x.com/codequarium, Instagram https://www.instagram.com/codequarium
 - Serves: Kenya, Uganda, Ghana and Nigeria
 - Email: info@codequarium.tech
 - Website: https://codequarium.tech
